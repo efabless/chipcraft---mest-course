@@ -229,7 +229,7 @@ module top(input logic clk, input logic reset, input logic [31:0] cyc_cnt, outpu
    assign ui_in[7:4] = 4'b0000;
    m5_if_neq(m5_target, FPGA, ['assign uio_in = 8'b0;'])
    logic ena = 1'b0;
-   logic rst_n = ! reset;
+   wire rst_n = ! reset;
    
    // Or, to provide specific inputs at specific times (as for lab C-TB) ...
    // BE SURE TO COMMENT THE ASSIGNMENT OF INPUTS ABOVE.

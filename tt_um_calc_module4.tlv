@@ -129,7 +129,7 @@ module top(input logic clk, input logic reset, input logic [31:0] cyc_cnt, outpu
    assign ui_in = r[7:0];
    assign uio_in = 8'b0;
    logic ena = 1'b0;
-   logic rst_n = ! reset;
+   wire rst_n = ! reset;
    
    // Instantiate the Tiny Tapeout module.
    m5_my_design tt(.*);
